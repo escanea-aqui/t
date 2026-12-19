@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tarjeta</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f4f1ea;color:#1d1a3a;font:17px/1.5 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+h1{font-size:28px;margin:0 0 8px}
+p{margin:0;color:#5b567a}
+#box{display:none}
+</style>
+</head>
+<body>
+<div id="box">
+<h1>Tarjeta <span id="num"></span></h1>
+<p>Esta tarjeta todavía no está activada.</p>
+</div>
+<script>
+(function(){
+  var parts=location.pathname.split('/').filter(Boolean);
+  var code=parts[parts.length-1]||'';
+  if(/\.html$/.test(code))code=parts[parts.length-2]||'';
+  function show(){document.getElementById('num').textContent=code;document.getElementById('box').style.display='block'}
+  var s=document.createElement('script');
+  s.src='../enlaces.js?v='+Date.now();
+  s.onload=function(){
+    var url=(window.ENLACES||{})[code];
+    if(url&&/^https?:\/\//i.test(url))location.replace(url);else show();
+  };
+  s.onerror=show;
+  document.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
