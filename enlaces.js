@@ -6,7 +6,7 @@
 // ===============================================================
 var ENLACES = {
   "01": "https://www.instagram.com/femirami?bqrl=cWEybWlheGMxbHo5",
-  "02": "",
+  "02": "https://www.instagram.com/juli.exe67?fqnt=MXdrdjExYTIxZjRscQ==",
   "03": "",
   "04": "",
   "05": "",
