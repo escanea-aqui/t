@@ -9,7 +9,7 @@ var ENLACES = {
   "02": "https://www.instagram.com/juli.exe67?fqnt=MXdrdjExYTIxZjRscQ==",
   "03": "",
   "04": "",
-  "05": "",
+  "05": "https://www.instagram.com/cr1ss_cherry",
   "06": "",
   "07": "",
   "08": "",
